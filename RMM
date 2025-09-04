@@ -1,0 +1,14 @@
+Id: RMM.CWAPP
+Publisher: CW RMM LG
+Name: CW RMM
+Version: 1.0.0
+License: Proprietary
+InstallerType: msi
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://prod.setup.itsupport247.net/windows/BareboneAgent/32/AVD_HOSTS-LYONS_GADDIS_Windows_OS_ITSPlatform_TKN6cca02d0-f44c-4ebb-8576-f4509141d2ce/MSI/setup
+    InstallerSha256: 2A3CB7A263F81D69F61DC934ACCBA1A4FFC5194B44DFDDA74D8BE6616872D56B
+Commands:
+  - myapp
+ShortDescription: My custom line-of-business application deployed via Nerdio Unified Catalog.
+Moniker: myapp
